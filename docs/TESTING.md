@@ -41,6 +41,8 @@ Run `python tests/browser_smoke.py --screenshots` to refresh desktop homepage, s
 
 `quality.yml` runs source and browser checks on pushes to `main` and pull requests. `pages.yml` validates source before publishing static assets. The two workflows are independent; browser tests are not yet a deployment gate.
 
+The workflows pin Ubuntu 24.04 rather than a moving `ubuntu-latest` image so the runner remains compatible with the pinned Playwright version.
+
 ## Limits and manual follow-up
 
 The browser suite needs network access for CDN resources. It currently targets Chromium rather than a cross-browser matrix. It does not prove screen-reader compatibility, WCAG conformance, SEO ranking, backend security, real email delivery, or a performance target. Dedicated accessibility, keyboard, and performance audits remain future work.
