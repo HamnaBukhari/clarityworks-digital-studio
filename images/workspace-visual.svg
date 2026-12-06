@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title">
+  <title id="title">Connected website experience</title><rect width="900" height="560" rx="24" fill="#203551"/><circle cx="800" cy="90" r="160" fill="#f4c21d" opacity=".07"/>
+  <rect x="90" y="60" width="650" height="425" rx="16" fill="#ede7d4"/><path d="M90 110H740" stroke="#12203a" stroke-opacity=".2"/><g fill="#12203a"><circle cx="117" cy="85" r="5"/><circle cx="137" cy="85" r="5"/><circle cx="157" cy="85" r="5"/></g>
+  <text x="125" y="155" font-family="Arial,sans-serif" font-weight="700" font-size="20" fill="#12203a">ClarityWorks</text><rect x="125" y="185" width="580" height="145" rx="12" fill="#12203a"/>
+  <text x="150" y="230" font-family="Arial,sans-serif" font-weight="700" font-size="26" fill="#ede7d4">Clear thinking.</text><text x="150" y="265" font-family="Arial,sans-serif" font-weight="700" font-size="26" fill="#ede7d4">Better experiences.</text><rect x="150" y="287" width="110" height="20" rx="10" fill="#f4c21d"/>
+  <g fill="#d9d1b8"><rect x="125" y="355" width="177" height="90" rx="10"/><rect x="315" y="355" width="177" height="90" rx="10"/><rect x="505" y="355" width="200" height="90" rx="10"/></g>
+  <rect x="658" y="240" width="150" height="265" rx="24" fill="#12203a" stroke="#f4c21d" stroke-width="3"/><rect x="674" y="277" width="118" height="205" rx="10" fill="#ede7d4"/><rect x="688" y="300" width="90" height="60" rx="6" fill="#203551"/><path d="M690 389H775M690 410H755M690 431H770" stroke="#53647b" stroke-width="6"/>
+</svg>

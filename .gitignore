@@ -1,0 +1,24 @@
+# Local tooling and account state
+.sf/
+.sfdx/
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+artifacts/
+playwright-report/
+test-results/
+*.log
+Thumbs.db
+.DS_Store
+css/style.css (append)
+# Original local reference images are excluded from the portfolio publication.
+/images/*.png
+/images/*.jpg
+/_site/

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title">
+  <title id="title">A goal becomes a structured roadmap</title><rect width="900" height="560" rx="24" fill="#12203a"/><circle cx="770" cy="100" r="170" fill="#f4c21d" opacity=".08"/>
+  <g font-family="Arial,sans-serif"><text x="65" y="85" font-size="18" letter-spacing="4" fill="#f4c21d">THE NEXT STEP, MADE CLEAR</text><text x="65" y="148" font-size="43" font-weight="700" fill="#ede7d4">Start with a goal.</text>
+  <rect x="65" y="200" width="770" height="105" rx="18" fill="#203551" stroke="#53647b"/><text x="95" y="245" font-size="19" fill="#b8c5d4">YOUR DIRECTION</text><text x="95" y="278" font-size="24" fill="#ede7d4">Build skills. Create projects. Share your work.</text><path d="M190 387H710" stroke="#f4c21d" stroke-width="3" stroke-dasharray="8 8"/>
+  <g fill="#f4c21d"><circle cx="190" cy="387" r="29"/><circle cx="450" cy="387" r="29"/><circle cx="710" cy="387" r="29"/></g><g font-size="22" font-weight="700" fill="#12203a" text-anchor="middle"><text x="190" y="395">1</text><text x="450" y="395">2</text><text x="710" y="395">3</text></g><g font-size="24" fill="#ede7d4" text-anchor="middle"><text x="190" y="461">Learn</text><text x="450" y="461">Build</text><text x="710" y="461">Reflect</text></g></g>
+</svg>

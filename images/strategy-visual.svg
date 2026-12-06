@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-labelledby="title">
+  <title id="title">A strategy board connecting discovery, design, and delivery</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#12203a"/><stop offset="1" stop-color="#243d5a"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ede7d4" stroke-opacity=".07"/></pattern></defs>
+  <rect width="900" height="650" rx="32" fill="url(#bg)"/><rect width="900" height="650" rx="32" fill="url(#grid)"/><circle cx="760" cy="100" r="155" fill="#f4c21d" opacity=".08"/>
+  <g font-family="Arial,sans-serif"><text x="70" y="86" font-size="19" letter-spacing="5" fill="#f4c21d">CLARITYWORKS</text><text x="70" y="155" font-size="45" font-weight="700" fill="#ede7d4">Ideas become direction.</text><text x="70" y="196" font-size="21" fill="#b8c5d4">A clear path from the first question to the next step.</text>
+  <path d="M250 370H650" stroke="#f4c21d" stroke-width="3" stroke-dasharray="8 9"/>
+  <rect x="70" y="280" width="220" height="205" rx="22" fill="#ede7d4"/><text x="98" y="329" font-size="17" fill="#53647b">01 / UNDERSTAND</text><circle cx="119" cy="380" r="17" fill="none" stroke="#12203a" stroke-width="5"/><path d="m132 393 15 15" stroke="#12203a" stroke-width="5"/><text x="98" y="449" font-size="28" font-weight="700" fill="#12203a">Discover</text>
+  <rect x="340" y="280" width="220" height="205" rx="22" fill="#f4c21d"/><text x="368" y="329" font-size="17" fill="#394351">02 / CONNECT</text><path d="m383 361 24 14-24 14-24-14z m-24 27 24 14 24-14" fill="none" stroke="#12203a" stroke-width="4"/><text x="368" y="449" font-size="28" font-weight="700" fill="#12203a">Design</text>
+  <rect x="610" y="280" width="220" height="205" rx="22" fill="#ede7d4"/><text x="638" y="329" font-size="17" fill="#53647b">03 / MAKE IT REAL</text><path d="m652 365-14 15 14 15 m28-30 14 15-14 15 m-8-39-12 48" fill="none" stroke="#12203a" stroke-width="4"/><text x="638" y="449" font-size="28" font-weight="700" fill="#12203a">Deliver</text>
+  <path d="M70 552H830" stroke="#ede7d4" stroke-opacity=".2"/><text x="70" y="590" font-size="17" fill="#b8c5d4">STRATEGY / DESIGN / TECHNOLOGY</text></g>
+</svg>

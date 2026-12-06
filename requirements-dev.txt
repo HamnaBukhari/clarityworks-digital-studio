@@ -1,0 +1,2 @@
+# Test tooling only. The website and local server have no install dependencies.
+playwright==1.55.0

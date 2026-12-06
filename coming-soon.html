@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ClarityWorks Coming Soon – get early access to the next generation of AI-powered solutions.">
+    <title>Coming Soon - ClarityWorks</title>
+    <link rel="shortcut icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Core styles -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <div id="nav-placeholder"></div>
+
+    <main>
+        <!-- Coming Soon Hero -->
+        <section class="hero--home hero--about hero--coming-soon">
+            <div class="container hero--about__container text-center">
+                <div class="hero-badge-row">
+                    <span class="hero-badge">AI Workspace</span>
+                    <span class="hero-badge">Automation Pods</span>
+                    <span class="hero-badge">Executive Playbooks</span>
+                </div>
+                <p class="text-gold text-uppercase fw-semibold mb-3 letter-spaced">Coming Soon</p>
+                <h1 class="mb-3 text-white">A preview of what comes next</h1>
+                <p class="text-light">Sample countdown: a 30-day preview that restarts on each visit. There is no scheduled launch.</p>
+                <p class="text-light lead hero-subtitle">We’re building a unified workspace that combines AI co-pilots, decision intelligence, and people-first coaching so teams can move from idea to impact in weeks.</p>
+
+                <div class="coming-countdown mt-4" aria-label="Countdown">
+                    <div class="countdown-box" data-unit="days">
+                        <div class="countdown-ring">
+                            <span class="countdown-value">--</span>
+                        </div>
+                        <p class="countdown-label">Days</p>
+                    </div>
+                    <div class="countdown-box" data-unit="hours">
+                        <div class="countdown-ring">
+                            <span class="countdown-value">--</span>
+                        </div>
+                        <p class="countdown-label">Hours</p>
+                    </div>
+                    <div class="countdown-box" data-unit="minutes">
+                        <div class="countdown-ring">
+                            <span class="countdown-value">--</span>
+                        </div>
+                        <p class="countdown-label">Minutes</p>
+                    </div>
+                    <div class="countdown-box" data-unit="seconds">
+                        <div class="countdown-ring">
+                            <span class="countdown-value">--</span>
+                        </div>
+                        <p class="countdown-label">Seconds</p>
+                    </div>
+                </div>
+
+                <div class="hero-cta-row justify-content-center mt-4">
+                    <a class="btn btn--primary" href="#early-access">Join the Waitlist</a>
+                    <a class="btn btn--secondary" href="contact.html">Talk to ClarityWorks</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Early access -->
+        <section class="section--white py-5" id="early-access">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6">
+                        <p class="kicker text-uppercase text-gold mb-2 fw-semibold letter-spacing-sm">Early Access</p>
+                        <h2 class="mb-3">Explore the early-access experience</h2>
+                        <p class="mb-4">This fictional launch page demonstrates a countdown and a responsive signup form. There is no scheduled launch or live waitlist.</p>
+                        <ul class="services-overview__list">
+                            <li>Pair executive coaching with shipping squads for rapid experimentation.</li>
+                            <li>Unlock secure AI assistants tuned to your workflows and compliance needs.</li>
+                            <li>Receive launch playbooks, adoption kits, and ongoing success reviews.</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <form data-demo-form class="coming-form card shadow-sm p-4">
+                            <div class="mb-3">
+                                <label for="comingName" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="comingName" placeholder="Jordan Lee">
+                            </div>
+                            <div class="mb-3">
+                                <label for="comingEmail" class="form-label">Work Email</label>
+                                <input type="email" class="form-control" id="comingEmail" placeholder="you@company.com">
+                            </div>
+                            <div class="mb-3">
+                                <label for="comingCompany" class="form-label">Company</label>
+                                <input type="text" class="form-control" id="comingCompany" placeholder="Acme Labs">
+                            </div>
+                            <div class="mb-3">
+                                <label for="comingFocus" class="form-label">Primary Focus</label>
+                                <select id="comingFocus" class="form-select">
+                                    <option value="strategy">AI Strategy & Operating Model</option>
+                                    <option value="automation">Workflow Automation</option>
+                                    <option value="coaching">Executive Enablement</option>
+                                    <option value="ops">Digital Operations</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn--primary w-100">Preview Signup</button>
+                            <p class="small text-muted text-center mt-2 mb-0">We’ll respond within one business day.</p>
+                        <p role="status" class="small text-center mt-3 mb-0" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="js/components.js"></script>
+    <script src="js/load-components.js"></script>
+    <script>
+        (function(){
+            const countdown = document.querySelector('.coming-countdown');
+            if(!countdown) return;
+
+            const targetAttr = countdown.getAttribute('data-target-date');
+            const targetDate = targetAttr ? new Date(targetAttr) : new Date(Date.now() + 30 * 24 * 60 * 60 * 1000);
+
+            const units = {
+                days: 24 * 60 * 60 * 1000,
+                hours: 60 * 60 * 1000,
+                minutes: 60 * 1000,
+                seconds: 1000
+            };
+
+            const maxMap = { days: 365, hours: 24, minutes: 60, seconds: 60 };
+
+            const boxes = [...countdown.querySelectorAll('.countdown-box')];
+
+            function tick(){
+                const now = Date.now();
+                let diff = Math.max(0, targetDate.getTime() - now);
+
+                const values = {
+                    days: Math.floor(diff / units.days)
+                };
+                diff %= units.days;
+                values.hours = Math.floor(diff / units.hours);
+                diff %= units.hours;
+                values.minutes = Math.floor(diff / units.minutes);
+                diff %= units.minutes;
+                values.seconds = Math.floor(diff / units.seconds);
+
+                boxes.forEach(box => {
+                    const unit = box.dataset.unit;
+                    const value = Math.max(0, values[unit] ?? 0);
+                    const display = unit === 'days' ? value : String(value).padStart(2, '0');
+                    const valueEl = box.querySelector('.countdown-value');
+                    if(valueEl) valueEl.textContent = display;
+
+                    const ring = box.querySelector('.countdown-ring');
+                    if(ring){
+                        const max = maxMap[unit] || value || 1;
+                        const angle = Math.min(1, (max === 0 ? 0 : (value % max) / max)) * 360;
+                        ring.style.setProperty('--progress-angle', angle + 'deg');
+                    }
+                });
+
+                if(targetDate.getTime() - now <= 0){
+                    clearInterval(timer);
+                }
+            }
+
+            let timer = setInterval(tick, 1000);
+            tick();
+        })();
+    </script>
+    <script src="js/demo-forms.js"></script>
+</body>
+</html>
